@@ -18,7 +18,7 @@ spec:
         app: mayank
     spec:
       containers:
-      - image: mdhack/myapache
+      - image: mdhack/myserver
         name: myserver
         resources: {}
 status: {}
